@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+![Andyen512's GitHub stats](https://github-readme-stats.vercel.app/api?username=Andyen512&count_private=true&show_icons=true&theme=flag-india&show_owner=true)
+![Andyen512's Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Andyen512&layout=compact&hide_border=true&langs_count=10)
